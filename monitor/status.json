@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:33:57.016386Z",
+  "generated_at": "2026-11-29T22:15:37.793835Z",
   "overall": "online",
   "counts": {
     "online": 4,
@@ -14,12 +14,12 @@
       "repo": "GabrielGonzagaSilva/QuantoLab",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 267,
-      "checked_at": "2026-11-29T15:33:54.143431Z",
+      "latency_ms": 234,
+      "checked_at": "2026-11-29T22:15:34.526140Z",
       "final_url": "https://quantolab.com.br/",
       "ssl": {
         "expires_at": "2027-01-09T20:54:40Z",
-        "days_remaining": 41
+        "days_remaining": 40
       },
       "error": null,
       "issues": []
@@ -31,12 +31,12 @@
       "repo": "GabrielGonzagaSilva/aureum-hub",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 559,
-      "checked_at": "2026-11-29T15:33:55.065879Z",
+      "latency_ms": 708,
+      "checked_at": "2026-11-29T22:15:35.242808Z",
       "final_url": "https://gabrielgonzagasilva.cloudflareaccess.com/cdn-cgi/access/login/aureum-hub-api.gabrielgonzagasilva.workers.dev",
       "ssl": {
         "expires_at": "2027-01-07T17:35:45Z",
-        "days_remaining": 39
+        "days_remaining": 38
       },
       "error": null,
       "issues": []
@@ -48,8 +48,8 @@
       "repo": "GabrielGonzagaSilva/Aureum-Site-Comercial",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 170,
-      "checked_at": "2026-11-29T15:33:55.924169Z",
+      "latency_ms": 855,
+      "checked_at": "2026-11-29T22:15:36.189450Z",
       "final_url": "https://gabrielgonzagasilva.github.io/Aureum-Site-Comercial/",
       "ssl": {
         "expires_at": "2026-12-29T23:44:45Z",
@@ -65,8 +65,8 @@
       "repo": "GabrielGonzagaSilva/presentation-os",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 123,
-      "checked_at": "2026-11-29T15:33:56.551378Z",
+      "latency_ms": 129,
+      "checked_at": "2026-11-29T22:15:37.415825Z",
       "final_url": "https://gabrielgonzagasilva.github.io/presentation-os/portfolio/",
       "ssl": {
         "expires_at": "2026-12-29T23:44:45Z",
