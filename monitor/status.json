@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:15:37.793835Z",
+  "generated_at": "2026-11-30T03:31:46.974902Z",
   "overall": "online",
   "counts": {
     "online": 4,
@@ -14,8 +14,8 @@
       "repo": "GabrielGonzagaSilva/QuantoLab",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 234,
-      "checked_at": "2026-11-29T22:15:34.526140Z",
+      "latency_ms": 236,
+      "checked_at": "2026-11-30T03:31:44.452129Z",
       "final_url": "https://quantolab.com.br/",
       "ssl": {
         "expires_at": "2027-01-09T20:54:40Z",
@@ -31,8 +31,8 @@
       "repo": "GabrielGonzagaSilva/aureum-hub",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 708,
-      "checked_at": "2026-11-29T22:15:35.242808Z",
+      "latency_ms": 517,
+      "checked_at": "2026-11-30T03:31:45.310914Z",
       "final_url": "https://gabrielgonzagasilva.cloudflareaccess.com/cdn-cgi/access/login/aureum-hub-api.gabrielgonzagasilva.workers.dev",
       "ssl": {
         "expires_at": "2027-01-07T17:35:45Z",
@@ -48,12 +48,12 @@
       "repo": "GabrielGonzagaSilva/Aureum-Site-Comercial",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 855,
-      "checked_at": "2026-11-29T22:15:36.189450Z",
+      "latency_ms": 95,
+      "checked_at": "2026-11-30T03:31:46.102454Z",
       "final_url": "https://gabrielgonzagasilva.github.io/Aureum-Site-Comercial/",
       "ssl": {
         "expires_at": "2026-12-29T23:44:45Z",
-        "days_remaining": 30
+        "days_remaining": 29
       },
       "error": null,
       "issues": []
@@ -65,12 +65,12 @@
       "repo": "GabrielGonzagaSilva/presentation-os",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 129,
-      "checked_at": "2026-11-29T22:15:37.415825Z",
+      "latency_ms": 94,
+      "checked_at": "2026-11-30T03:31:46.585521Z",
       "final_url": "https://gabrielgonzagasilva.github.io/presentation-os/portfolio/",
       "ssl": {
         "expires_at": "2026-12-29T23:44:45Z",
-        "days_remaining": 30
+        "days_remaining": 29
       },
       "error": null,
       "issues": []
