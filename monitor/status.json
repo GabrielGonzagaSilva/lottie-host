@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:24:15.965855Z",
+  "generated_at": "2026-12-01T04:52:03.143040Z",
   "overall": "online",
   "counts": {
     "online": 4,
@@ -14,12 +14,12 @@
       "repo": "GabrielGonzagaSilva/QuantoLab",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 349,
-      "checked_at": "2026-11-30T14:24:12.029560Z",
+      "latency_ms": 230,
+      "checked_at": "2026-12-01T04:52:00.239788Z",
       "final_url": "https://quantolab.com.br/",
       "ssl": {
         "expires_at": "2027-01-09T20:54:40Z",
-        "days_remaining": 40
+        "days_remaining": 39
       },
       "error": null,
       "issues": []
@@ -31,12 +31,12 @@
       "repo": "GabrielGonzagaSilva/aureum-hub",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 573,
-      "checked_at": "2026-11-30T14:24:13.357320Z",
+      "latency_ms": 597,
+      "checked_at": "2026-12-01T04:52:01.052940Z",
       "final_url": "https://gabrielgonzagasilva.cloudflareaccess.com/cdn-cgi/access/login/aureum-hub-api.gabrielgonzagasilva.workers.dev",
       "ssl": {
         "expires_at": "2027-01-07T17:35:45Z",
-        "days_remaining": 38
+        "days_remaining": 37
       },
       "error": null,
       "issues": []
@@ -48,12 +48,12 @@
       "repo": "GabrielGonzagaSilva/Aureum-Site-Comercial",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 127,
-      "checked_at": "2026-11-30T14:24:14.330630Z",
+      "latency_ms": 154,
+      "checked_at": "2026-12-01T04:52:01.953258Z",
       "final_url": "https://gabrielgonzagasilva.github.io/Aureum-Site-Comercial/",
       "ssl": {
         "expires_at": "2026-12-29T23:44:45Z",
-        "days_remaining": 29
+        "days_remaining": 28
       },
       "error": null,
       "issues": []
@@ -65,12 +65,12 @@
       "repo": "GabrielGonzagaSilva/presentation-os",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 75,
-      "checked_at": "2026-11-30T14:24:15.520331Z",
+      "latency_ms": 102,
+      "checked_at": "2026-12-01T04:52:02.669880Z",
       "final_url": "https://gabrielgonzagasilva.github.io/presentation-os/portfolio/",
       "ssl": {
         "expires_at": "2026-12-29T23:44:45Z",
-        "days_remaining": 29
+        "days_remaining": 28
       },
       "error": null,
       "issues": []
