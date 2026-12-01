@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:52:03.143040Z",
+  "generated_at": "2026-12-01T23:32:01.267245Z",
   "overall": "online",
   "counts": {
     "online": 4,
@@ -14,12 +14,12 @@
       "repo": "GabrielGonzagaSilva/QuantoLab",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 230,
-      "checked_at": "2026-12-01T04:52:00.239788Z",
+      "latency_ms": 308,
+      "checked_at": "2026-12-01T23:31:58.521005Z",
       "final_url": "https://quantolab.com.br/",
       "ssl": {
         "expires_at": "2027-01-09T20:54:40Z",
-        "days_remaining": 39
+        "days_remaining": 38
       },
       "error": null,
       "issues": []
@@ -31,12 +31,12 @@
       "repo": "GabrielGonzagaSilva/aureum-hub",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 597,
-      "checked_at": "2026-12-01T04:52:01.052940Z",
+      "latency_ms": 562,
+      "checked_at": "2026-12-01T23:31:59.410318Z",
       "final_url": "https://gabrielgonzagasilva.cloudflareaccess.com/cdn-cgi/access/login/aureum-hub-api.gabrielgonzagasilva.workers.dev",
       "ssl": {
         "expires_at": "2027-01-07T17:35:45Z",
-        "days_remaining": 37
+        "days_remaining": 36
       },
       "error": null,
       "issues": []
@@ -48,8 +48,8 @@
       "repo": "GabrielGonzagaSilva/Aureum-Site-Comercial",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 154,
-      "checked_at": "2026-12-01T04:52:01.953258Z",
+      "latency_ms": 127,
+      "checked_at": "2026-12-01T23:32:00.317245Z",
       "final_url": "https://gabrielgonzagasilva.github.io/Aureum-Site-Comercial/",
       "ssl": {
         "expires_at": "2026-12-29T23:44:45Z",
@@ -65,8 +65,8 @@
       "repo": "GabrielGonzagaSilva/presentation-os",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 102,
-      "checked_at": "2026-12-01T04:52:02.669880Z",
+      "latency_ms": 71,
+      "checked_at": "2026-12-01T23:32:00.900605Z",
       "final_url": "https://gabrielgonzagasilva.github.io/presentation-os/portfolio/",
       "ssl": {
         "expires_at": "2026-12-29T23:44:45Z",
