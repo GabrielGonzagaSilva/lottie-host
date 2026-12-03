@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T18:28:54.819715Z",
-  "overall": "degraded",
+  "generated_at": "2026-12-03T19:54:06.875712Z",
+  "overall": "online",
   "counts": {
-    "online": 3,
-    "degraded": 1,
+    "online": 4,
+    "degraded": 0,
     "offline": 0
   },
   "sites": [
@@ -12,23 +12,17 @@
       "name": "QuantoLab",
       "url": "https://quantolab.com.br/",
       "repo": "GabrielGonzagaSilva/QuantoLab",
-      "status": "degraded",
+      "status": "online",
       "status_code": 200,
-      "latency_ms": 4064,
-      "checked_at": "2026-12-02T18:28:45.881122Z",
+      "latency_ms": 393,
+      "checked_at": "2026-12-03T19:54:03.836519Z",
       "final_url": "https://quantolab.com.br/",
       "ssl": {
         "expires_at": "2027-01-09T20:54:40Z",
-        "days_remaining": 38
+        "days_remaining": 37
       },
       "error": null,
-      "issues": [
-        {
-          "severity": "warning",
-          "title": "Resposta lenta",
-          "detail": "Tempo de resposta: 4064 ms"
-        }
-      ]
+      "issues": []
     },
     {
       "id": "aureum-hub",
@@ -37,12 +31,12 @@
       "repo": "GabrielGonzagaSilva/aureum-hub",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 658,
-      "checked_at": "2026-12-02T18:28:52.635114Z",
+      "latency_ms": 704,
+      "checked_at": "2026-12-03T19:54:04.910230Z",
       "final_url": "https://gabrielgonzagasilva.cloudflareaccess.com/cdn-cgi/access/login/aureum-hub-api.gabrielgonzagasilva.workers.dev",
       "ssl": {
         "expires_at": "2027-01-07T17:35:45Z",
-        "days_remaining": 35
+        "days_remaining": 34
       },
       "error": null,
       "issues": []
@@ -54,12 +48,12 @@
       "repo": "GabrielGonzagaSilva/Aureum-Site-Comercial",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 60,
-      "checked_at": "2026-12-02T18:28:53.616687Z",
+      "latency_ms": 90,
+      "checked_at": "2026-12-03T19:54:05.939265Z",
       "final_url": "https://gabrielgonzagasilva.github.io/Aureum-Site-Comercial/",
       "ssl": {
         "expires_at": "2026-12-29T23:44:45Z",
-        "days_remaining": 27
+        "days_remaining": 26
       },
       "error": null,
       "issues": []
@@ -71,12 +65,12 @@
       "repo": "GabrielGonzagaSilva/presentation-os",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 240,
-      "checked_at": "2026-12-02T18:28:54.293514Z",
+      "latency_ms": 75,
+      "checked_at": "2026-12-03T19:54:06.484631Z",
       "final_url": "https://gabrielgonzagasilva.github.io/presentation-os/portfolio/",
       "ssl": {
         "expires_at": "2026-12-29T23:44:45Z",
-        "days_remaining": 27
+        "days_remaining": 26
       },
       "error": null,
       "issues": []
