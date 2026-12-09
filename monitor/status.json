@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:01:29.726255Z",
+  "generated_at": "2026-12-09T14:43:02.259268Z",
   "overall": "online",
   "counts": {
     "online": 4,
@@ -14,8 +14,8 @@
       "repo": "GabrielGonzagaSilva/QuantoLab",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 293,
-      "checked_at": "2026-12-09T02:01:26.948353Z",
+      "latency_ms": 243,
+      "checked_at": "2026-12-09T14:42:58.936870Z",
       "final_url": "https://quantolab.com.br/",
       "ssl": {
         "expires_at": "2027-01-09T20:54:40Z",
@@ -31,8 +31,8 @@
       "repo": "GabrielGonzagaSilva/aureum-hub",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 776,
-      "checked_at": "2026-12-09T02:01:27.817516Z",
+      "latency_ms": 649,
+      "checked_at": "2026-12-09T14:42:59.875813Z",
       "final_url": "https://gabrielgonzagasilva.cloudflareaccess.com/cdn-cgi/access/login/aureum-hub-api.gabrielgonzagasilva.workers.dev",
       "ssl": {
         "expires_at": "2027-03-07T19:20:21Z",
@@ -48,8 +48,8 @@
       "repo": "GabrielGonzagaSilva/Aureum-Site-Comercial",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 80,
-      "checked_at": "2026-12-09T02:01:28.886293Z",
+      "latency_ms": 246,
+      "checked_at": "2026-12-09T14:43:00.896132Z",
       "final_url": "https://gabrielgonzagasilva.github.io/Aureum-Site-Comercial/",
       "ssl": {
         "expires_at": "2027-02-26T23:45:44Z",
@@ -65,8 +65,8 @@
       "repo": "GabrielGonzagaSilva/presentation-os",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 65,
-      "checked_at": "2026-12-09T02:01:29.391193Z",
+      "latency_ms": 145,
+      "checked_at": "2026-12-09T14:43:01.678253Z",
       "final_url": "https://gabrielgonzagasilva.github.io/presentation-os/portfolio/",
       "ssl": {
         "expires_at": "2027-02-26T23:45:44Z",
