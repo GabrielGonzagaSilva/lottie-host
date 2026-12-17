@@ -1,14 +1,8 @@
 {
-  "generated_at": "2026-12-17T15:57:46.334127Z",
+  "generated_at": "2026-12-17T20:27:01.037837Z",
   "retention_days": 30,
   "sites": {
     "quantolab": [
-      {
-        "checked_at": "2026-11-17T19:51:19.431290Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 873
-      },
       {
         "checked_at": "2026-11-18T02:11:01.544809Z",
         "status": "online",
@@ -452,15 +446,15 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 321
+      },
+      {
+        "checked_at": "2026-12-17T20:26:58.038016Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 239
       }
     ],
     "aureum-hub": [
-      {
-        "checked_at": "2026-11-17T19:51:21.154780Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 1255
-      },
       {
         "checked_at": "2026-11-18T02:11:02.704183Z",
         "status": "online",
@@ -904,15 +898,15 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 666
+      },
+      {
+        "checked_at": "2026-12-17T20:26:58.882431Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 708
       }
     ],
     "aureum-site-comercial": [
-      {
-        "checked_at": "2026-11-17T19:51:22.815631Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 181
-      },
       {
         "checked_at": "2026-11-18T02:11:03.889543Z",
         "status": "online",
@@ -1356,15 +1350,15 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 211
+      },
+      {
+        "checked_at": "2026-12-17T20:26:59.905570Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 136
       }
     ],
     "portfolio": [
-      {
-        "checked_at": "2026-11-17T19:51:23.327275Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 137
-      },
       {
         "checked_at": "2026-11-18T02:11:04.479362Z",
         "status": "online",
@@ -1808,6 +1802,12 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 129
+      },
+      {
+        "checked_at": "2026-12-17T20:27:00.589982Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 139
       }
     ]
   }
