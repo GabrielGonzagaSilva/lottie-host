@@ -1,20 +1,8 @@
 {
-  "generated_at": "2026-12-21T09:38:21.345842Z",
+  "generated_at": "2026-12-21T19:27:42.832433Z",
   "retention_days": 30,
   "sites": {
     "quantolab": [
-      {
-        "checked_at": "2026-11-21T11:25:48.092885Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 354
-      },
-      {
-        "checked_at": "2026-11-21T18:08:45.387725Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 360
-      },
       {
         "checked_at": "2026-11-21T23:14:23.406026Z",
         "status": "online",
@@ -494,21 +482,15 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 212
+      },
+      {
+        "checked_at": "2026-12-21T19:27:39.897024Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 224
       }
     ],
     "aureum-hub": [
-      {
-        "checked_at": "2026-11-21T11:25:49.011992Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 643
-      },
-      {
-        "checked_at": "2026-11-21T18:08:46.324803Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 767
-      },
       {
         "checked_at": "2026-11-21T23:14:24.046581Z",
         "status": "online",
@@ -988,21 +970,15 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 548
+      },
+      {
+        "checked_at": "2026-12-21T19:27:40.769069Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 598
       }
     ],
     "aureum-site-comercial": [
-      {
-        "checked_at": "2026-11-21T11:25:49.875451Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 142
-      },
-      {
-        "checked_at": "2026-11-21T18:08:47.413091Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 155
-      },
       {
         "checked_at": "2026-11-21T23:14:24.935053Z",
         "status": "online",
@@ -1482,21 +1458,15 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 126
+      },
+      {
+        "checked_at": "2026-12-21T19:27:41.722025Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 91
       }
     ],
     "portfolio": [
-      {
-        "checked_at": "2026-11-21T11:25:50.346128Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 122
-      },
-      {
-        "checked_at": "2026-11-21T18:08:48.029173Z",
-        "status": "online",
-        "status_code": 200,
-        "latency_ms": 127
-      },
       {
         "checked_at": "2026-11-21T23:14:25.433500Z",
         "status": "online",
@@ -1976,6 +1946,12 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 77
+      },
+      {
+        "checked_at": "2026-12-21T19:27:42.412111Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 74
       }
     ]
   }
