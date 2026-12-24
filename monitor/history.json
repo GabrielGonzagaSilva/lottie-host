@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:37:49.667349Z",
+  "generated_at": "2026-12-24T00:49:13.222757Z",
   "retention_days": 30,
   "sites": {
     "quantolab": [
@@ -494,6 +494,12 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 255
+      },
+      {
+        "checked_at": "2026-12-24T00:49:10.339549Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 263
       }
     ],
     "aureum-hub": [
@@ -988,6 +994,12 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 709
+      },
+      {
+        "checked_at": "2026-12-24T00:49:11.388635Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 592
       }
     ],
     "aureum-site-comercial": [
@@ -1482,6 +1494,12 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 135
+      },
+      {
+        "checked_at": "2026-12-24T00:49:12.204190Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 117
       }
     ],
     "portfolio": [
@@ -1976,6 +1994,12 @@
         "status": "online",
         "status_code": 200,
         "latency_ms": 135
+      },
+      {
+        "checked_at": "2026-12-24T00:49:12.799472Z",
+        "status": "online",
+        "status_code": 200,
+        "latency_ms": 74
       }
     ]
   }
