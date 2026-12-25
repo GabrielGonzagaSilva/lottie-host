@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:19:20.456297Z",
+  "generated_at": "2026-12-25T00:24:19.966235Z",
   "overall": "online",
   "counts": {
     "online": 4,
@@ -14,12 +14,12 @@
       "repo": "GabrielGonzagaSilva/QuantoLab",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 432,
-      "checked_at": "2026-12-24T20:19:17.322654Z",
+      "latency_ms": 268,
+      "checked_at": "2026-12-25T00:24:17.143787Z",
       "final_url": "https://quantolab.com.br/",
       "ssl": {
         "expires_at": "2027-03-09T21:16:25Z",
-        "days_remaining": 75
+        "days_remaining": 74
       },
       "error": null,
       "issues": []
@@ -31,8 +31,8 @@
       "repo": "GabrielGonzagaSilva/aureum-hub",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 707,
-      "checked_at": "2026-12-24T20:19:18.450607Z",
+      "latency_ms": 458,
+      "checked_at": "2026-12-25T00:24:17.904690Z",
       "final_url": "https://gabrielgonzagasilva.cloudflareaccess.com/cdn-cgi/access/login/aureum-hub-api.gabrielgonzagasilva.workers.dev",
       "ssl": {
         "expires_at": "2027-03-07T19:20:21Z",
@@ -48,12 +48,12 @@
       "repo": "GabrielGonzagaSilva/Aureum-Site-Comercial",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 173,
-      "checked_at": "2026-12-24T20:19:19.373056Z",
+      "latency_ms": 139,
+      "checked_at": "2026-12-25T00:24:18.582526Z",
       "final_url": "https://gabrielgonzagasilva.github.io/Aureum-Site-Comercial/",
       "ssl": {
         "expires_at": "2027-02-26T23:45:44Z",
-        "days_remaining": 64
+        "days_remaining": 63
       },
       "error": null,
       "issues": []
@@ -65,12 +65,12 @@
       "repo": "GabrielGonzagaSilva/presentation-os",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 122,
-      "checked_at": "2026-12-24T20:19:20.023636Z",
+      "latency_ms": 146,
+      "checked_at": "2026-12-25T00:24:19.435816Z",
       "final_url": "https://gabrielgonzagasilva.github.io/presentation-os/portfolio/",
       "ssl": {
         "expires_at": "2027-02-26T23:45:44Z",
-        "days_remaining": 64
+        "days_remaining": 63
       },
       "error": null,
       "issues": []
