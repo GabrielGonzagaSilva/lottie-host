@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:09:18.444263Z",
+  "generated_at": "2026-12-28T02:08:52.597527Z",
   "overall": "online",
   "counts": {
     "online": 4,
@@ -14,8 +14,8 @@
       "repo": "GabrielGonzagaSilva/QuantoLab",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 244,
-      "checked_at": "2026-12-27T22:09:15.369126Z",
+      "latency_ms": 159,
+      "checked_at": "2026-12-28T02:08:49.593904Z",
       "final_url": "https://quantolab.com.br/",
       "ssl": {
         "expires_at": "2027-03-09T21:16:25Z",
@@ -31,8 +31,8 @@
       "repo": "GabrielGonzagaSilva/aureum-hub",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 714,
-      "checked_at": "2026-12-27T22:09:16.264155Z",
+      "latency_ms": 675,
+      "checked_at": "2026-12-28T02:08:50.485517Z",
       "final_url": "https://gabrielgonzagasilva.cloudflareaccess.com/cdn-cgi/access/login/aureum-hub-api.gabrielgonzagasilva.workers.dev",
       "ssl": {
         "expires_at": "2027-03-07T19:20:21Z",
@@ -48,12 +48,12 @@
       "repo": "GabrielGonzagaSilva/Aureum-Site-Comercial",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 141,
-      "checked_at": "2026-12-27T22:09:17.281538Z",
+      "latency_ms": 145,
+      "checked_at": "2026-12-28T02:08:51.402440Z",
       "final_url": "https://gabrielgonzagasilva.github.io/Aureum-Site-Comercial/",
       "ssl": {
         "expires_at": "2027-02-26T23:45:44Z",
-        "days_remaining": 61
+        "days_remaining": 60
       },
       "error": null,
       "issues": []
@@ -65,12 +65,12 @@
       "repo": "GabrielGonzagaSilva/presentation-os",
       "status": "online",
       "status_code": 200,
-      "latency_ms": 128,
-      "checked_at": "2026-12-27T22:09:17.972827Z",
+      "latency_ms": 139,
+      "checked_at": "2026-12-28T02:08:52.063136Z",
       "final_url": "https://gabrielgonzagasilva.github.io/presentation-os/portfolio/",
       "ssl": {
         "expires_at": "2027-02-26T23:45:44Z",
-        "days_remaining": 61
+        "days_remaining": 60
       },
       "error": null,
       "issues": []
